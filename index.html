@@ -288,100 +288,120 @@
     <h1>PRE<em>-</em>MUNDIAL<br>HOCKEY</h1>
     <p class="header-sub">Cuestionario de evaluación inicial para jugadores. Esta información es confidencial y será utilizada exclusivamente para diseñar tu plan de entrenamiento personalizado.</p>
   </div>
+
   <div id="form-area">
-    <div class="section-title">Datos Personales</div>
-    <div class="form-block">
-      <div class="q-num">01</div>
-      <label for="nombre">Nombre completo</label>
-      <input type="text" id="nombre" placeholder="Tu nombre y apellido" required>
-    </div>
-    <div class="form-block">
-      <div class="q-num">02</div>
-      <label for="edad">Edad</label>
-      <input type="number" id="edad" placeholder="Ej: 27" min="14" max="60" required>
-    </div>
-    <div class="form-block">
-      <div class="q-num">03</div>
-      <label for="email">Correo electrónico</label>
-      <p class="hint">Te enviaremos tu plan de entrenamiento personalizado aquí.</p>
-      <input type="email" id="email" placeholder="tu@correo.com" required>
-    </div>
-    <div class="form-block">
-      <div class="q-num">04</div>
-      <label for="posicion">Posición en cancha</label>
-      <select id="posicion">
-        <option value="" disabled selected>Selecciona tu posición</option>
-        <option>Arquero / Portera</option>
-        <option>Defensa</option>
-        <option>Mediocampista</option>
-        <option>Delantera / Atacante</option>
-        <option>Polivalente</option>
-      </select>
-    </div>
-    <div class="section-title">Objetivos &amp; Ambiciones</div>
-    <div class="form-block">
-      <div class="q-num">05</div>
-      <label for="objetivo">¿Qué te gustaría mejorar en estos 2 meses antes del mundial?</label>
-      <p class="hint">Puedes mencionar aspectos físicos, técnicos o de bienestar personal.</p>
-      <textarea id="objetivo" placeholder="Ej: mejorar mi movilidad de cadera, llegar con más energía a los últimos cuartos..."></textarea>
-    </div>
-    <div class="section-title">Evaluación Física</div>
-    <div class="form-block">
-      <div class="q-num">06</div>
-      <label>¿Cuáles consideras tus fortalezas físicas actuales?</label>
-      <p class="hint">Selecciona todas las que apliquen.</p>
-      <div class="check-group">
-        <label class="check-item"><input type="checkbox" name="fortaleza" value="velocidad"><span>Velocidad / explosividad</span></label>
-        <label class="check-item"><input type="checkbox" name="fortaleza" value="resistencia"><span>Resistencia aeróbica</span></label>
-        <label class="check-item"><input type="checkbox" name="fortaleza" value="fuerza"><span>Fuerza muscular</span></label>
-        <label class="check-item"><input type="checkbox" name="fortaleza" value="flexibilidad"><span>Flexibilidad / movilidad</span></label>
-        <label class="check-item"><input type="checkbox" name="fortaleza" value="coordinacion"><span>Coordinación motriz</span></label>
-        <label class="check-item"><input type="checkbox" name="fortaleza" value="equilibrio"><span>Equilibrio / propiocepción</span></label>
+    <form id="mi-form" action="https://formspree.io/f/xkoedona" method="POST">
+
+      <div class="section-title">Datos Personales</div>
+
+      <div class="form-block">
+        <div class="q-num">01</div>
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre y apellido" required>
       </div>
-    </div>
-    <div class="form-block">
-      <div class="q-num">07</div>
-      <label>¿Cuáles son tus debilidades físicas o áreas a mejorar?</label>
-      <p class="hint">Selecciona las que reconoces en tu rendimiento actual.</p>
-      <div class="check-group">
-        <label class="check-item"><input type="checkbox" name="debilidad" value="velocidad"><span>Velocidad / explosividad</span></label>
-        <label class="check-item"><input type="checkbox" name="debilidad" value="resistencia"><span>Resistencia aeróbica</span></label>
-        <label class="check-item"><input type="checkbox" name="debilidad" value="fuerza"><span>Fuerza muscular</span></label>
-        <label class="check-item"><input type="checkbox" name="debilidad" value="flexibilidad"><span>Flexibilidad / movilidad</span></label>
-        <label class="check-item"><input type="checkbox" name="debilidad" value="coordinacion"><span>Coordinación motriz</span></label>
-        <label class="check-item"><input type="checkbox" name="debilidad" value="equilibrio"><span>Equilibrio / propiocepción</span></label>
+
+      <div class="form-block">
+        <div class="q-num">02</div>
+        <label for="edad">Edad</label>
+        <input type="number" id="edad" name="edad" placeholder="Ej: 27" min="14" max="60" required>
       </div>
-    </div>
-    <div class="form-block">
-      <div class="q-num">08</div>
-      <label for="lesiones">¿Tienes o has tenido lesiones recientes o crónicas que deba considerar?</label>
-      <p class="hint">Describe zona afectada, tipo de lesión y si aún presenta molestias.</p>
-      <textarea id="lesiones" placeholder="Ej: tendinitis rotuliana derecha hace 4 meses, actualmente sin dolor..."></textarea>
-    </div>
-    <div class="section-title">Bienestar &amp; Contexto</div>
-    <div class="form-block">
-      <div class="q-num">09</div>
-      <label for="nivel-carga">¿Cómo describes tu nivel de carga y recuperación en las últimas semanas?</label>
-      <div class="range-value" id="rango-display">5</div>
-      <div class="range-sublabel" id="rango-label">Carga moderada</div>
-      <input type="range" id="nivel-carga" min="1" max="10" value="5" oninput="updateRange(this.value)">
-      <div class="range-labels">
-        <span>1 — Muy descansado</span>
-        <span>10 — Agotado</span>
+
+      <div class="form-block">
+        <div class="q-num">03</div>
+        <label for="email">Correo electrónico</label>
+        <p class="hint">Te enviaremos tu plan de entrenamiento personalizado aquí.</p>
+        <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
       </div>
-    </div>
-    <div class="form-block">
-      <div class="q-num">10</div>
-      <label for="comentarios">¿Hay algo más que quieras que sepa sobre ti antes de armar tu plan?</label>
-      <p class="hint">Hábitos de sueño, alimentación, factores de estrés, o cualquier cosa relevante.</p>
-      <textarea id="comentarios" placeholder="Escribe libremente..."></textarea>
-    </div>
-    <div class="submit-area">
-      <button class="submit-btn" onclick="handleSubmit()">ENVIAR CUESTIONARIO →</button>
-      <p class="footer-note">Toda la información es confidencial y será utilizada únicamente por el cuerpo de kinesiología.<br>
-      <strong>Dracos — Preparación Física &amp; Bienestar Deportivo</strong></p>
-    </div>
+
+      <div class="form-block">
+        <div class="q-num">04</div>
+        <label for="posicion">Posición en cancha</label>
+        <select id="posicion" name="posicion">
+          <option value="" disabled selected>Selecciona tu posición</option>
+          <option>Arquero / Portera</option>
+          <option>Defensa</option>
+          <option>Mediocampista</option>
+          <option>Delantera / Atacante</option>
+          <option>Polivalente</option>
+        </select>
+      </div>
+
+      <div class="section-title">Objetivos &amp; Ambiciones</div>
+
+      <div class="form-block">
+        <div class="q-num">05</div>
+        <label for="objetivo">¿Qué te gustaría mejorar en estos 2 meses antes del mundial?</label>
+        <p class="hint">Puedes mencionar aspectos físicos, técnicos o de bienestar personal.</p>
+        <textarea id="objetivo" name="objetivo" placeholder="Ej: mejorar mi movilidad de cadera, llegar con más energía a los últimos cuartos..."></textarea>
+      </div>
+
+      <div class="section-title">Evaluación Física</div>
+
+      <div class="form-block">
+        <div class="q-num">06</div>
+        <label>¿Cuáles consideras tus fortalezas físicas actuales?</label>
+        <p class="hint">Selecciona todas las que apliquen.</p>
+        <div class="check-group">
+          <label class="check-item"><input type="checkbox" name="fortaleza" value="Velocidad / explosividad"><span>Velocidad / explosividad</span></label>
+          <label class="check-item"><input type="checkbox" name="fortaleza" value="Resistencia aeróbica"><span>Resistencia aeróbica</span></label>
+          <label class="check-item"><input type="checkbox" name="fortaleza" value="Fuerza muscular"><span>Fuerza muscular</span></label>
+          <label class="check-item"><input type="checkbox" name="fortaleza" value="Flexibilidad / movilidad"><span>Flexibilidad / movilidad</span></label>
+          <label class="check-item"><input type="checkbox" name="fortaleza" value="Coordinación motriz"><span>Coordinación motriz</span></label>
+          <label class="check-item"><input type="checkbox" name="fortaleza" value="Equilibrio / propiocepción"><span>Equilibrio / propiocepción</span></label>
+        </div>
+      </div>
+
+      <div class="form-block">
+        <div class="q-num">07</div>
+        <label>¿Cuáles son tus debilidades físicas o áreas a mejorar?</label>
+        <p class="hint">Selecciona las que reconoces en tu rendimiento actual.</p>
+        <div class="check-group">
+          <label class="check-item"><input type="checkbox" name="debilidad" value="Velocidad / explosividad"><span>Velocidad / explosividad</span></label>
+          <label class="check-item"><input type="checkbox" name="debilidad" value="Resistencia aeróbica"><span>Resistencia aeróbica</span></label>
+          <label class="check-item"><input type="checkbox" name="debilidad" value="Fuerza muscular"><span>Fuerza muscular</span></label>
+          <label class="check-item"><input type="checkbox" name="debilidad" value="Flexibilidad / movilidad"><span>Flexibilidad / movilidad</span></label>
+          <label class="check-item"><input type="checkbox" name="debilidad" value="Coordinación motriz"><span>Coordinación motriz</span></label>
+          <label class="check-item"><input type="checkbox" name="debilidad" value="Equilibrio / propiocepción"><span>Equilibrio / propiocepción</span></label>
+        </div>
+      </div>
+
+      <div class="form-block">
+        <div class="q-num">08</div>
+        <label for="lesiones">¿Tienes o has tenido lesiones recientes o crónicas que deba considerar?</label>
+        <p class="hint">Describe zona afectada, tipo de lesión y si aún presenta molestias.</p>
+        <textarea id="lesiones" name="lesiones" placeholder="Ej: tendinitis rotuliana derecha hace 4 meses, actualmente sin dolor..."></textarea>
+      </div>
+
+      <div class="section-title">Bienestar &amp; Contexto</div>
+
+      <div class="form-block">
+        <div class="q-num">09</div>
+        <label for="nivel-carga">¿Cómo describes tu nivel de carga y recuperación en las últimas semanas?</label>
+        <div class="range-value" id="rango-display">5</div>
+        <div class="range-sublabel" id="rango-label">Carga moderada</div>
+        <input type="range" id="nivel-carga" name="nivel_carga" min="1" max="10" value="5" oninput="updateRange(this.value)">
+        <div class="range-labels">
+          <span>1 — Muy descansado</span>
+          <span>10 — Agotado</span>
+        </div>
+      </div>
+
+      <div class="form-block">
+        <div class="q-num">10</div>
+        <label for="comentarios">¿Hay algo más que quieras que sepa sobre ti antes de armar tu plan?</label>
+        <p class="hint">Hábitos de sueño, alimentación, factores de estrés, o cualquier cosa relevante.</p>
+        <textarea id="comentarios" name="comentarios" placeholder="Escribe libremente..."></textarea>
+      </div>
+
+      <div class="submit-area">
+        <button type="submit" class="submit-btn">ENVIAR CUESTIONARIO →</button>
+        <p class="footer-note">Toda la información es confidencial y será utilizada únicamente por el cuerpo de kinesiología.<br>
+        <strong>Dracos — Preparación Física &amp; Bienestar Deportivo</strong></p>
+      </div>
+
+    </form>
   </div>
+
   <div class="success" id="success-screen">
     <div class="success-ring">
       <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
@@ -390,8 +410,10 @@
     <p>Gracias por completar el cuestionario.<br>Recibirás tu plan de entrenamiento personalizado<br>pronto en tu correo.</p>
   </div>
 </div>
+
 <script>
   const labels = ['','Muy descansado','Descansado','Leve carga','Carga leve-moderada','Carga moderada','Carga media-alta','Carga alta','Muy cargado','Casi agotado','Agotado'];
+
   function updateRange(val) {
     document.getElementById('rango-display').textContent = val;
     document.getElementById('rango-label').textContent = labels[val] || '';
@@ -399,21 +421,32 @@
     document.getElementById('nivel-carga').style.setProperty('--pct', pct);
   }
   updateRange(5);
-  function handleSubmit() {
-    const nombre = document.getElementById('nombre').value.trim();
-    const email  = document.getElementById('email').value.trim();
-    if (!nombre || !email) {
-      alert('Por favor completa al menos tu nombre y correo electrónico.');
-      return;
+
+  document.getElementById('mi-form').addEventListener('submit', async function(e) {
+    e.preventDefault();
+    const form = e.target;
+    const data = new FormData(form);
+    try {
+      const res = await fetch('https://formspree.io/f/xkoedona', {
+        method: 'POST',
+        body: data,
+        headers: { 'Accept': 'application/json' }
+      });
+      if (res.ok) {
+        document.getElementById('form-area').style.display = 'none';
+        const s = document.getElementById('success-screen');
+        s.style.display = 'block';
+        s.style.opacity = 0;
+        s.style.transition = 'opacity 0.55s ease';
+        requestAnimationFrame(() => { s.style.opacity = 1; });
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        alert('Hubo un error al enviar. Por favor intenta de nuevo.');
+      }
+    } catch(err) {
+      alert('Error de conexión. Verifica tu internet e intenta de nuevo.');
     }
-    document.getElementById('form-area').style.display = 'none';
-    const s = document.getElementById('success-screen');
-    s.style.display = 'block';
-    s.style.opacity = 0;
-    s.style.transition = 'opacity 0.55s ease';
-    requestAnimationFrame(() => { s.style.opacity = 1; });
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }
+  });
 </script>
 </body>
 </html>
